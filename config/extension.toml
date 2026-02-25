@@ -1,0 +1,36 @@
+[core]
+reloadable = true
+order = 0
+
+[package]
+version = "1.0.0"
+category = "Simulation"
+title = "Stellar Bridge"
+description = "Seamless interface connecting external applications to Isaac Sim."
+authors = ["Sodero Co., Ltd."]
+repository = ""
+keywords = ["bridge", "remote-control", "digital-twin", "sim-to-real", "sensor-streaming"]
+changelog = "docs/CHANGELOG.md"
+readme = "docs/README.md"
+icon = "data/stellar_favicon.png"
+preview_image = "data/stellar_bridge_preview.png"
+
+[dependencies]
+"omni.kit.uiapp" = {}
+"omni.kit.pipapi" = {} 
+"isaacsim.gui.components" = {}
+"isaacsim.core.api" = {}
+"isaacsim.storage.native" = {}
+"isaacsim.core.deprecation_manager" = {}
+
+[[python.module]]
+name = "scripts.extension"
+
+[python.pipapi]
+use_online_index = true
+requirements = [
+    "pyzmq==27.1.0"
+]
+modules = [
+    "zmq"
+]
