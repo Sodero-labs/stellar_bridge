@@ -24,7 +24,7 @@ preview_image = "data/stellar_bridge_preview.png"
 "isaacsim.core.deprecation_manager" = {}
 
 [[python.module]]
-name = "scripts.extension"
+name = "stellar_bridge"
 
 [python.pipapi]
 use_online_index = true
